@@ -1,14 +1,81 @@
 *{
     box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h1{
+    text-align: center;
 }
 
 form{
     display: flex;
-    width: 15%;
-    margin: 0 auto;
+    justify-content: center;
+    width: auto;
+    margin: 0 auto;    
 }
 
 textarea{
     max-width: 165px;
     min-height: 90px;
+}
+
+legend{
+    font-size: 20px;
+}
+
+fieldset{
+    width: 350px;
+}
+
+.fCouple, .sCouple, .birthday, .exp, .thCouple, .foCouple, .fiCouple, .brand, .car-model{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.used{
+    width: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.gender{
+    display: flex;
+}
+
+select[id="brand"],[id="model"]{
+    width: 150px;
+}
+
+.car-price > input{
+    display: flex;
+    width: 200px;
+}
+
+datalist{
+    display: flex;
+    justify-content:space-around;
+    width: 0;
+    font-size: 14px;
+}
+
+label[for="male"], [for="female"]{
+    margin-left: 40px;
+}
+
+.form-elem{
+    margin-top: 20px;
+}
+
+.form-elem-btn{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 25px;
+}
+
+.form-elem-btn input{
+    width: 100px;
+    height: 40px;
+    font-size: 22px;
 }
